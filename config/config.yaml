@@ -1,0 +1,16 @@
+database:
+  host: localhost
+  port: 5432
+  name: assignment_01
+  user: postgres
+  password: matkhaumoi123
+
+api:
+  products_url: https://fakestoreapi.com/products
+  timeout: 10
+
+pipeline:
+  data_dir: data/
+  orders_file: orders.csv
+  batch_size: 50
+  log_file: etl.log

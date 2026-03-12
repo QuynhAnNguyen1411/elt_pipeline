@@ -1,0 +1,175 @@
+[14:48:45] [INFO] Pipeline started
+[14:48:45] [INFO] Extracting...
+[14:48:46] [INFO] Transforming...
+[14:48:46] [INFO] Loading...
+[14:48:46] [INFO] Pipeline finished!
+[23:23:36] [INFO] Pipeline started
+[23:23:36] [INFO] Extracting...
+[23:23:38] [INFO] Transforming...
+[23:23:38] [INFO] Loading...
+[23:23:38] [INFO] Pipeline finished!
+[2026-03-12 23:40:47.378] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-12 23:40:47.378] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-12 23:40:51.826] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-12 23:40:51.845] [INFO   ] [main] [main:32] - Loading...
+[2026-03-12 23:40:52.148] [INFO   ] [main] [main:35] - Pipeline finished!
+[2026-03-12 23:49:19.742] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-12 23:49:19.743] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-12 23:49:21.309] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-12 23:49:21.328] [INFO   ] [main] [main:32] - Loading...
+[2026-03-12 23:49:21.511] [INFO   ] [main] [main:35] - Pipeline finished!
+[2026-03-13 00:11:37.980] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-13 00:11:37.980] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-13 00:11:39.533] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-13 00:11:39.549] [INFO   ] [main] [main:32] - Loading...
+[2026-03-13 00:11:39.867] [INFO   ] [main] [main:35] - Pipeline finished!
+[2026-03-13 00:12:44.920] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-13 00:12:44.921] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-13 00:12:46.507] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-13 00:12:46.523] [INFO   ] [main] [main:32] - Loading...
+[2026-03-13 00:12:46.682] [INFO   ] [main] [main:35] - Pipeline finished!
+[2026-03-13 00:13:19.218] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-13 00:13:19.219] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-13 00:13:21.660] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-13 00:13:21.677] [INFO   ] [main] [main:32] - Loading...
+[2026-03-13 00:13:21.844] [INFO   ] [main] [main:35] - Pipeline finished!
+[2026-03-13 00:15:47.372] [INFO   ] [db_extractor] [<module>:26] - Khởi tạo connection pool thành công (min=1, max=5)
+[2026-03-13 00:15:47.568] [INFO   ] [loader] [<module>:11] - Khởi tạo SQLAlchemy engine thành công
+[2026-03-13 00:15:47.568] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-13 00:15:47.568] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-13 00:15:47.568] [INFO   ] [api_extractor] [api_extractor:10] - Bắt đầu gọi API: https://fakestoreapi.com/products
+[2026-03-13 00:15:47.568] [DEBUG  ] [api_extractor] [api_extractor:12] - Đang gửi request...
+[2026-03-13 00:15:47.570] [DEBUG  ] [connectionpool] [_new_conn:1049] - Starting new HTTPS connection (1): fakestoreapi.com:443
+[2026-03-13 00:15:48.128] [DEBUG  ] [connectionpool] [_make_request:544] - https://fakestoreapi.com:443 "GET /products HTTP/1.1" 200 None
+[2026-03-13 00:15:48.128] [DEBUG  ] [api_extractor] [api_extractor:14] - Nhận response: status=200, size=10640 bytes
+[2026-03-13 00:15:48.129] [INFO   ] [api_extractor] [api_extractor:18] - API trả về 20 sản phẩm
+[2026-03-13 00:15:48.129] [INFO   ] [api_extractor] [api_extractor:31] - Extract hoàn tất: 20 sản phẩm hợp lệ
+[2026-03-13 00:15:49.131] [INFO   ] [csv_extractor] [csv_extractor:14] - Bắt đầu đọc file CSV: C:\Users\Nguyen Thuy Quynh\PyCharmMiscProject\ETL_Pipeline\data\orders.csv
+[2026-03-13 00:15:49.133] [INFO   ] [csv_extractor] [csv_extractor:18] - Đọc thành công: 500 rows, 6 cols
+[2026-03-13 00:15:49.134] [DEBUG  ] [csv_extractor] [csv_extractor:19] - Các cột hiện có: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'status']
+[2026-03-13 00:15:49.135] [INFO   ] [csv_extractor] [csv_extractor:25] - CSV extract hoàn tất: trả về 500 rows
+[2026-03-13 00:15:49.135] [DEBUG  ] [db_extractor] [db_extractor:35] - Lấy connection từ pool thành công
+[2026-03-13 00:15:49.138] [INFO   ] [db_extractor] [db_extractor:41] - DB OK - 20 customers loaded
+[2026-03-13 00:15:49.138] [DEBUG  ] [db_extractor] [db_extractor:56] - Đã trả connection về pool
+[2026-03-13 00:15:49.138] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-13 00:15:49.138] [INFO   ] [transformer] [transform:8] - Bắt đầu transform: orders=500, products=20, customers=20
+[2026-03-13 00:15:49.139] [DEBUG  ] [transformer] [transform:14] - Sau to_datetime: dtype=str
+[2026-03-13 00:15:49.141] [DEBUG  ] [transformer] [transform:20] - Các giá trị status sau chuẩn hóa: ['pending', 'completed', 'cancelled']
+[2026-03-13 00:15:49.142] [WARNING] [transformer] [transform:28] - Dropped 2 rows vì quantity <= 0
+[2026-03-13 00:15:49.143] [WARNING] [transformer] [transform:38] - Dropped 1 rows vì ngày tương lai
+[2026-03-13 00:15:49.156] [INFO   ] [transformer] [transform:80] - Transform hoàn tất: 495 rows, daily=276 ngày, category=4 nhóm
+[2026-03-13 00:15:49.156] [INFO   ] [main] [main:32] - Loading...
+[2026-03-13 00:15:49.156] [INFO   ] [loader] [loader:20] - Bắt đầu load dữ liệu vào DB
+[2026-03-13 00:15:49.156] [DEBUG  ] [loader] [loader:23] - fact_orders schema: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'status', 'title', 'price', 'category', 'rating_rate', 'rating_count', 'name', 'email', 'city', 'registration_date', 'total_amount'], rows: 495
+[2026-03-13 00:15:49.296] [INFO   ] [loader] [loader:30] - Loaded fact_orders: 495 rows
+[2026-03-13 00:15:49.296] [DEBUG  ] [loader] [loader:32] - daily_summary schema: ['order_date', 'total_orders', 'total_revenue', 'avg_order_value'], rows: 276
+[2026-03-13 00:15:49.318] [INFO   ] [loader] [loader:39] - Loaded daily_summary: 276 rows
+[2026-03-13 00:15:49.318] [DEBUG  ] [loader] [loader:42] - category_summary schema: ['category', 'total_orders', 'total_revenue', 'top_product'], rows: 4
+[2026-03-13 00:15:49.336] [INFO   ] [loader] [loader:49] - Loaded category_summary: 4 rows
+[2026-03-13 00:15:49.336] [INFO   ] [loader] [loader:52] - Load hoàn tất: 3/3 bảng thành công
+[2026-03-13 00:15:49.336] [INFO   ] [main] [main:35] - Pipeline finished!
+[2026-03-13 00:18:17.246] [INFO   ] [db_extractor] [<module>:26] - Khởi tạo connection pool thành công (min=1, max=5)
+[2026-03-13 00:18:17.433] [INFO   ] [loader] [<module>:11] - Khởi tạo SQLAlchemy engine thành công
+[2026-03-13 00:18:17.433] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-13 00:18:17.433] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-13 00:18:17.433] [INFO   ] [api_extractor] [api_extractor:10] - Bắt đầu gọi API: https://fakestoreapi.com/products
+[2026-03-13 00:18:17.433] [DEBUG  ] [api_extractor] [api_extractor:12] - Đang gửi request...
+[2026-03-13 00:18:17.435] [DEBUG  ] [connectionpool] [_new_conn:1049] - Starting new HTTPS connection (1): fakestoreapi.com:443
+[2026-03-13 00:18:18.011] [DEBUG  ] [connectionpool] [_make_request:544] - https://fakestoreapi.com:443 "GET /products HTTP/1.1" 200 None
+[2026-03-13 00:18:18.012] [DEBUG  ] [api_extractor] [api_extractor:14] - Nhận response: status=200, size=10640 bytes
+[2026-03-13 00:18:18.012] [INFO   ] [api_extractor] [api_extractor:18] - API trả về 20 sản phẩm
+[2026-03-13 00:18:18.012] [INFO   ] [api_extractor] [api_extractor:31] - Extract hoàn tất: 20 sản phẩm hợp lệ
+[2026-03-13 00:18:19.014] [INFO   ] [csv_extractor] [csv_extractor:14] - Bắt đầu đọc file CSV: C:\Users\Nguyen Thuy Quynh\PyCharmMiscProject\ETL_Pipeline\data\orders.csv
+[2026-03-13 00:18:19.016] [INFO   ] [csv_extractor] [csv_extractor:18] - Đọc thành công: 500 rows, 6 cols
+[2026-03-13 00:18:19.017] [DEBUG  ] [csv_extractor] [csv_extractor:19] - Các cột hiện có: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'status']
+[2026-03-13 00:18:19.017] [INFO   ] [csv_extractor] [csv_extractor:25] - CSV extract hoàn tất: trả về 500 rows
+[2026-03-13 00:18:19.018] [DEBUG  ] [db_extractor] [db_extractor:35] - Lấy connection từ pool thành công
+[2026-03-13 00:18:19.021] [INFO   ] [db_extractor] [db_extractor:41] - DB OK - 20 customers loaded
+[2026-03-13 00:18:19.021] [DEBUG  ] [db_extractor] [db_extractor:56] - Đã trả connection về pool
+[2026-03-13 00:18:19.021] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-13 00:18:19.021] [INFO   ] [transformer] [transform:8] - Bắt đầu transform: orders=500, products=20, customers=20
+[2026-03-13 00:18:19.022] [DEBUG  ] [transformer] [transform:14] - Sau to_datetime: dtype=str
+[2026-03-13 00:18:19.024] [DEBUG  ] [transformer] [transform:20] - Các giá trị status sau chuẩn hóa: ['pending', 'completed', 'cancelled']
+[2026-03-13 00:18:19.025] [WARNING] [transformer] [transform:28] - Dropped 2 rows vì quantity <= 0
+[2026-03-13 00:18:19.026] [WARNING] [transformer] [transform:38] - Dropped 1 rows vì ngày tương lai
+[2026-03-13 00:18:19.038] [INFO   ] [transformer] [transform:80] - Transform hoàn tất: 495 rows, daily=276 ngày, category=4 nhóm
+[2026-03-13 00:18:19.038] [INFO   ] [main] [main:32] - Loading...
+[2026-03-13 00:18:19.039] [INFO   ] [loader] [loader:20] - Bắt đầu load dữ liệu vào DB
+[2026-03-13 00:18:19.039] [DEBUG  ] [loader] [loader:23] - fact_orders schema: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'status', 'title', 'price', 'category', 'rating_rate', 'rating_count', 'name', 'email', 'city', 'registration_date', 'total_amount'], rows: 495
+[2026-03-13 00:18:19.158] [INFO   ] [loader] [loader:30] - Loaded fact_orders: 495 rows
+[2026-03-13 00:18:19.158] [DEBUG  ] [loader] [loader:32] - daily_summary schema: ['order_date', 'total_orders', 'total_revenue', 'avg_order_value'], rows: 276
+[2026-03-13 00:18:19.186] [INFO   ] [loader] [loader:39] - Loaded daily_summary: 276 rows
+[2026-03-13 00:18:19.186] [DEBUG  ] [loader] [loader:42] - category_summary schema: ['category', 'total_orders', 'total_revenue', 'top_product'], rows: 4
+[2026-03-13 00:18:19.202] [INFO   ] [loader] [loader:49] - Loaded category_summary: 4 rows
+[2026-03-13 00:18:19.202] [INFO   ] [loader] [loader:52] - Load hoàn tất: 3/3 bảng thành công
+[2026-03-13 00:18:19.202] [INFO   ] [main] [main:35] - Pipeline finished!
+[2026-03-13 00:22:23.001] [INFO   ] [db_extractor] [<module>:26] - Khởi tạo connection pool thành công (min=1, max=5)
+[2026-03-13 00:22:23.186] [INFO   ] [loader] [<module>:11] - Khởi tạo SQLAlchemy engine thành công
+[2026-03-13 00:22:23.186] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-13 00:22:23.186] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-13 00:22:23.186] [INFO   ] [api_extractor] [api_extractor:10] - Bắt đầu gọi API: https://fakestoreapi.com/products
+[2026-03-13 00:22:23.186] [DEBUG  ] [api_extractor] [api_extractor:12] - Đang gửi request...
+[2026-03-13 00:22:23.188] [DEBUG  ] [connectionpool] [_new_conn:1049] - Starting new HTTPS connection (1): fakestoreapi.com:443
+[2026-03-13 00:22:23.768] [DEBUG  ] [connectionpool] [_make_request:544] - https://fakestoreapi.com:443 "GET /products HTTP/1.1" 200 None
+[2026-03-13 00:22:23.769] [DEBUG  ] [api_extractor] [api_extractor:14] - Nhận response: status=200, size=10640 bytes
+[2026-03-13 00:22:23.769] [INFO   ] [api_extractor] [api_extractor:18] - API trả về 20 sản phẩm
+[2026-03-13 00:22:23.769] [INFO   ] [api_extractor] [api_extractor:31] - Extract hoàn tất: 20 sản phẩm hợp lệ
+[2026-03-13 00:22:24.772] [INFO   ] [csv_extractor] [csv_extractor:14] - Bắt đầu đọc file CSV: C:\Users\Nguyen Thuy Quynh\PyCharmMiscProject\ETL_Pipeline\data\orders.csv
+[2026-03-13 00:22:24.775] [INFO   ] [csv_extractor] [csv_extractor:18] - Đọc thành công: 500 rows, 6 cols
+[2026-03-13 00:22:24.776] [DEBUG  ] [csv_extractor] [csv_extractor:19] - Các cột hiện có: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'status']
+[2026-03-13 00:22:24.776] [INFO   ] [csv_extractor] [csv_extractor:25] - CSV extract hoàn tất: trả về 500 rows
+[2026-03-13 00:22:24.777] [DEBUG  ] [db_extractor] [db_extractor:35] - Lấy connection từ pool thành công
+[2026-03-13 00:22:24.781] [INFO   ] [db_extractor] [db_extractor:41] - DB OK - 20 customers loaded
+[2026-03-13 00:22:24.781] [DEBUG  ] [db_extractor] [db_extractor:56] - Đã trả connection về pool
+[2026-03-13 00:22:24.781] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-13 00:22:24.781] [INFO   ] [transformer] [transform:8] - Bắt đầu transform: orders=500, products=20, customers=20
+[2026-03-13 00:22:24.782] [DEBUG  ] [transformer] [transform:14] - Sau to_datetime: dtype=str
+[2026-03-13 00:22:24.784] [DEBUG  ] [transformer] [transform:20] - Các giá trị status sau chuẩn hóa: ['pending', 'completed', 'cancelled']
+[2026-03-13 00:22:24.785] [WARNING] [transformer] [transform:28] - Dropped 2 rows vì quantity <= 0
+[2026-03-13 00:22:24.785] [WARNING] [transformer] [transform:38] - Dropped 1 rows vì ngày tương lai
+[2026-03-13 00:22:24.798] [INFO   ] [transformer] [transform:80] - Transform hoàn tất: 495 rows, daily=276 ngày, category=4 nhóm
+[2026-03-13 00:22:24.798] [INFO   ] [main] [main:32] - Loading...
+[2026-03-13 00:22:24.798] [INFO   ] [loader] [loader:20] - Bắt đầu load dữ liệu vào DB
+[2026-03-13 00:22:24.798] [DEBUG  ] [loader] [loader:23] - fact_orders schema: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'status', 'title', 'price', 'category', 'rating_rate', 'rating_count', 'name', 'email', 'city', 'registration_date', 'total_amount'], rows: 495
+[2026-03-13 00:22:25.052] [INFO   ] [loader] [loader:30] - Loaded fact_orders: 495 rows
+[2026-03-13 00:22:25.052] [DEBUG  ] [loader] [loader:32] - daily_summary schema: ['order_date', 'total_orders', 'total_revenue', 'avg_order_value'], rows: 276
+[2026-03-13 00:22:25.078] [INFO   ] [loader] [loader:39] - Loaded daily_summary: 276 rows
+[2026-03-13 00:22:25.078] [DEBUG  ] [loader] [loader:42] - category_summary schema: ['category', 'total_orders', 'total_revenue', 'top_product'], rows: 4
+[2026-03-13 00:22:25.094] [INFO   ] [loader] [loader:49] - Loaded category_summary: 4 rows
+[2026-03-13 00:22:25.094] [INFO   ] [loader] [loader:52] - Load hoàn tất: 3/3 bảng thành công
+[2026-03-13 00:22:25.094] [INFO   ] [main] [main:35] - Pipeline finished!
+[2026-03-13 00:24:20.945] [INFO   ] [db_extractor] [<module>:26] - Khởi tạo connection pool thành công (min=1, max=5)
+[2026-03-13 00:24:21.132] [INFO   ] [loader] [<module>:11] - Khởi tạo SQLAlchemy engine thành công
+[2026-03-13 00:24:21.132] [INFO   ] [main] [main:19] - Pipeline started
+[2026-03-13 00:24:21.132] [INFO   ] [main] [main:22] - Extracting...
+[2026-03-13 00:24:21.132] [INFO   ] [api_extractor] [api_extractor:10] - Bắt đầu gọi API: https://fakestoreapi.com/products
+[2026-03-13 00:24:21.132] [DEBUG  ] [api_extractor] [api_extractor:12] - Đang gửi request...
+[2026-03-13 00:24:21.134] [DEBUG  ] [connectionpool] [_new_conn:1049] - Starting new HTTPS connection (1): fakestoreapi.com:443
+[2026-03-13 00:24:21.682] [DEBUG  ] [connectionpool] [_make_request:544] - https://fakestoreapi.com:443 "GET /products HTTP/1.1" 200 None
+[2026-03-13 00:24:21.683] [DEBUG  ] [api_extractor] [api_extractor:14] - Nhận response: status=200, size=10640 bytes
+[2026-03-13 00:24:21.683] [INFO   ] [api_extractor] [api_extractor:18] - API trả về 20 sản phẩm
+[2026-03-13 00:24:21.683] [INFO   ] [api_extractor] [api_extractor:31] - Extract hoàn tất: 20 sản phẩm hợp lệ
+[2026-03-13 00:24:22.685] [INFO   ] [csv_extractor] [csv_extractor:14] - Bắt đầu đọc file CSV: C:\Users\Nguyen Thuy Quynh\PyCharmMiscProject\ETL_Pipeline\data\orders.csv
+[2026-03-13 00:24:22.687] [INFO   ] [csv_extractor] [csv_extractor:18] - Đọc thành công: 500 rows, 6 cols
+[2026-03-13 00:24:22.688] [DEBUG  ] [csv_extractor] [csv_extractor:19] - Các cột hiện có: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'status']
+[2026-03-13 00:24:22.688] [INFO   ] [csv_extractor] [csv_extractor:25] - CSV extract hoàn tất: trả về 500 rows
+[2026-03-13 00:24:22.689] [DEBUG  ] [db_extractor] [db_extractor:35] - Lấy connection từ pool thành công
+[2026-03-13 00:24:22.691] [INFO   ] [db_extractor] [db_extractor:41] - DB OK - 20 customers loaded
+[2026-03-13 00:24:22.691] [DEBUG  ] [db_extractor] [db_extractor:56] - Đã trả connection về pool
+[2026-03-13 00:24:22.692] [INFO   ] [main] [main:28] - Transforming...
+[2026-03-13 00:24:22.692] [INFO   ] [transformer] [transform:8] - Bắt đầu transform: orders=500, products=20, customers=20
+[2026-03-13 00:24:22.693] [DEBUG  ] [transformer] [transform:14] - Sau to_datetime: dtype=str
+[2026-03-13 00:24:22.695] [DEBUG  ] [transformer] [transform:20] - Các giá trị status sau chuẩn hóa: ['pending', 'completed', 'cancelled']
+[2026-03-13 00:24:22.695] [WARNING] [transformer] [transform:28] - Dropped 2 rows vì quantity <= 0
+[2026-03-13 00:24:22.696] [WARNING] [transformer] [transform:38] - Dropped 1 rows vì ngày tương lai
+[2026-03-13 00:24:22.707] [INFO   ] [transformer] [transform:80] - Transform hoàn tất: 495 rows, daily=276 ngày, category=4 nhóm
+[2026-03-13 00:24:22.708] [INFO   ] [main] [main:32] - Loading...
+[2026-03-13 00:24:22.708] [INFO   ] [loader] [loader:20] - Bắt đầu load dữ liệu vào DB
+[2026-03-13 00:24:22.708] [DEBUG  ] [loader] [loader:23] - fact_orders schema: ['order_id', 'customer_id', 'product_id', 'quantity', 'order_date', 'status', 'title', 'price', 'category', 'rating_rate', 'rating_count', 'name', 'email', 'city', 'registration_date', 'total_amount'], rows: 495
+[2026-03-13 00:24:22.824] [INFO   ] [loader] [loader:30] - Loaded fact_orders: 495 rows
+[2026-03-13 00:24:22.824] [DEBUG  ] [loader] [loader:32] - daily_summary schema: ['order_date', 'total_orders', 'total_revenue', 'avg_order_value'], rows: 276
+[2026-03-13 00:24:22.850] [INFO   ] [loader] [loader:39] - Loaded daily_summary: 276 rows
+[2026-03-13 00:24:22.851] [DEBUG  ] [loader] [loader:42] - category_summary schema: ['category', 'total_orders', 'total_revenue', 'top_product'], rows: 4
+[2026-03-13 00:24:22.866] [INFO   ] [loader] [loader:49] - Loaded category_summary: 4 rows
+[2026-03-13 00:24:22.866] [INFO   ] [loader] [loader:52] - Load hoàn tất: 3/3 bảng thành công
+[2026-03-13 00:24:22.866] [INFO   ] [main] [main:35] - Pipeline finished!
